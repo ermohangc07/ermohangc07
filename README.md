@@ -1,34 +1,67 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%"/>
+<img src="./assets/banner.svg" width="100%" alt="Mohan G.C. · Computer Engineer · Agentic AI Builder · Coding & Robotics Instructor"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=I+teach+300%2B+students+how+to+think+in+code;I+build+AI+agents+that+think+for+themselves;Plan+%E2%86%92+Execute+%E2%86%92+Reflect+%E2%86%92+Synthesize+%E2%86%92+Stop;Kathmandu%2C+Nepal+%F0%9F%87%B3%F0%9F%87%B5+%C2%B7+Open+to+AI%2FML+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=I+build+AI+agents+that+plan%2C+act+and+know+when+to+stop;I+teach+300%2B+students+how+to+think+in+code;Plan+%E2%86%92+Execute+%E2%86%92+Reflect+%E2%86%92+Synthesize+%E2%86%92+Stop;Kathmandu%2C+Nepal+%F0%9F%87%B3%F0%9F%87%B5+%C2%B7+Open+to+AI%2FML+roles" alt="I build AI agents that plan, act and know when to stop"/>
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ermohangc07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://goal-driven-agent.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/></a>
-<a href="https://www.tiktok.com/@er.mohangc07"><img src="https://img.shields.io/badge/TikTok-080C14?style=for-the-badge&logo=tiktok&logoColor=00E5FF"/></a>
-<img src="https://komarev.com/ghpvc/?username=ermohangc07&style=for-the-badge&color=534AB7&label=PROFILE+VIEWS"/>
+<a href="https://www.linkedin.com/in/ermohangc07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://goal-driven-agent.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live demo"/></a>
+<!-- TODO: add your public email and resume link, then uncomment these two badges.
+<a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-00E5FF?style=for-the-badge&logo=gmail&logoColor=080C14" alt="Email"/></a>
+<a href="YOUR_RESUME_LINK_HERE"><img src="https://img.shields.io/badge/Resume-534AB7?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
+-->
+<img src="https://komarev.com/ghpvc/?username=ermohangc07&style=for-the-badge&color=534AB7&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 <br/>
 
-## 🧠 My story
+## 👋 About me
 
-I'm a Computer Engineering student in Kathmandu. By day I teach Python and robotics to **300+ students** at Bright Future Secondary School — breaking hard technical ideas down so 8th and 9th graders can build real things with them. That habit of *"make it work, then make it clear"* carries straight into my own projects.
+I'm **Mohan G.C.**, a Computer Engineer from Kathmandu, Nepal, who builds **agentic AI systems**: software that doesn't just answer a prompt, but plans a task, executes it step by step, checks its own progress, and knows when to stop.
 
-Outside the classroom, I build **agentic AI systems** — software that doesn't just answer a prompt, but plans a task, executes it step by step, reflects on its own progress, and knows when to stop. My engineering thesis work included an **AI-based News Anchoring System**, and I've since gone deeper into building autonomous agents powered by Groq's LLaMA 3 inference.
+I also teach. As a Python and robotics instructor at **Bright Future Secondary School**, I guide **300+ students** in grades 8 and 9 from their first line of code to working robots. Explaining hard ideas to 8th and 9th graders made me a better engineer: *make it work, then make it clear.*
 
-```
-🔭 Currently building   → autonomous agents for research, notes & personal knowledge management
-🌱 Currently exploring  → multi-agent orchestration & retrieval-augmented memory
-🎓 Also                 → teaching the next generation of Nepali engineers to code & build robots
-📍 Based in             → Kathmandu, Nepal — open to AI/ML engineering roles
-```
+<table>
+<tr>
+<td>🎯 <b>Focus</b></td>
+<td>Autonomous agents, RAG, and agent memory</td>
+</tr>
+<tr>
+<td>🔭 <b>Building</b></td>
+<td>Agents for research, note-taking and personal knowledge management</td>
+</tr>
+<tr>
+<td>🌱 <b>Exploring</b></td>
+<td>Multi-agent orchestration and retrieval-augmented memory</td>
+</tr>
+<tr>
+<td>🎓 <b>Thesis</b></td>
+<td>AI-based News Anchoring System</td>
+</tr>
+<tr>
+<td>💼 <b>Looking for</b></td>
+<td>AI/ML engineering roles in agentic systems and applied ML</td>
+</tr>
+</table>
+
+<br/>
+
+## 🧭 Experience
+
+**Python & Robotics Instructor**, Bright Future Secondary School, Kathmandu
+- Teach programming and robotics to 300+ students across grades 8 and 9.
+- Design hands-on lessons where students build and program real robots.
+
+**Computer Engineering**, Kathmandu, Nepal
+- Engineering thesis: **AI-based News Anchoring System**.
+
+**Independent AI engineering**
+- Shipped a live, publicly deployed autonomous agent ([Goal-Driven-Agent](https://goal-driven-agent.streamlit.app)) and a family of research, memory and knowledge agents built on Groq's LLaMA 3 inference.
 
 <br/>
 
@@ -53,7 +86,7 @@ flowchart LR
 
 </div>
 
-Most of my projects follow the same control loop — an agent that plans before it acts, and knows when to stop. **Plan** → break the goal into steps. **Execute** → run the next step with the right tool. **Reflect** → check progress against the goal, loop back if incomplete. **Synthesize** → compile results once the goal is met. **Stop** → don't keep spinning after the job's done.
+Every agent I build follows this control loop. **Plan** breaks the goal into steps. **Execute** runs the next step with the right tool. **Reflect** checks progress against the goal and loops back if it isn't met. **Synthesize** compiles the results. **Stop** ends the run, so the agent never keeps spinning after the job is done.
 
 <br/>
 
@@ -66,9 +99,13 @@ Most of my projects follow the same control loop — an agent that plans before 
 <td width="50%" valign="top">
 
 ### 🎯 [Goal-Driven-Agent](https://github.com/ermohangc07/Goal-Driven-Agent)
-[🔴 **Live demo**](https://goal-driven-agent.streamlit.app)
+<a href="https://goal-driven-agent.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Live demo"/></a>
 
-Autonomous agent that runs a full **Plan → Execute → Reflect → Synthesize → Stop** loop on open-ended goals, without a human in the loop between steps.
+An autonomous agent that takes an open-ended goal and runs the full **Plan → Execute → Reflect → Synthesize → Stop** loop on its own, with no human needed between steps.
+
+<!-- TODO: add a short demo GIF here, for example:
+<img src="./assets/goal-driven-agent-demo.gif" width="100%" alt="Goal-Driven-Agent demo"/>
+-->
 
 `Python` `Groq` `LLaMA 3` `Streamlit`
 
@@ -77,9 +114,9 @@ Autonomous agent that runs a full **Plan → Execute → Reflect → Synthesize 
 
 ### 🔬 [Research-Agent](https://github.com/ermohangc07/Research-Agent)
 
-Takes a research question, breaks it into sub-questions, gathers and cross-checks information across sources, then synthesizes a single sourced answer.
+Breaks a research question into sub-questions, gathers and cross-checks information across sources, then writes one answer with its sources.
 
-`Python` `LLaMA 3` `Groq`
+`Python` `Groq` `LLaMA 3`
 
 </td>
 </tr>
@@ -88,7 +125,7 @@ Takes a research question, breaks it into sub-questions, gathers and cross-check
 
 ### 🧠 [personal-knowledge-agent](https://github.com/ermohangc07/personal-knowledge-agent)
 
-Turns a personal notes/document collection into a queryable knowledge base — retrieves relevant context before the model answers, instead of relying on memory alone.
+Turns a personal collection of notes and documents into a knowledge base you can query. It retrieves the relevant context before the model answers, instead of relying on the model's memory.
 
 `Python` `RAG`
 
@@ -97,9 +134,9 @@ Turns a personal notes/document collection into a queryable knowledge base — r
 
 ### 💾 [ai-notes-memory](https://github.com/ermohangc07/ai-notes-memory)
 
-A memory layer for note-taking agents — persists what's been discussed across sessions so the agent doesn't start from zero every time.
+A memory layer for note-taking agents. It keeps what was discussed across sessions, so the agent never starts from zero.
 
-`Python`
+`Python` `Agent memory`
 
 </td>
 </tr>
@@ -108,7 +145,7 @@ A memory layer for note-taking agents — persists what's been discussed across 
 
 ### 📝 [groq-ai-file-editor](https://github.com/ermohangc07/groq-ai-file-editor)
 
-Lets an LLM propose and apply file edits directly, powered by Groq's low-latency inference — built for fast local iteration loops.
+Lets an LLM propose and apply file edits directly, using Groq's low-latency inference for fast local iteration.
 
 `Python` `Groq`
 
@@ -116,8 +153,13 @@ Lets an LLM propose and apply file edits directly, powered by Groq's low-latency
 <td width="50%" valign="top">
 
 ### 📄 AI Resume Screening System
+![In progress](https://img.shields.io/badge/status-in_progress-FF6B35?style=flat-square)
 
-Screens and ranks resumes against a job description, with an in-progress push toward multi-resume ranking and score explainability.
+Screens and ranks resumes against a job description. Next up: ranking many resumes at once, and explaining each score.
+
+<!-- TODO: once the repo is public, turn the title above into a link:
+### 📄 [AI Resume Screening System](https://github.com/ermohangc07/REPO_NAME)
+-->
 
 `Python` `Streamlit` `Gemini 2.5 Flash`
 
@@ -127,76 +169,66 @@ Screens and ranks resumes against a job description, with an in-progress push to
 
 </div>
 
-> Each repo above should have its own README explaining the problem, the architecture, and a usage example — see the template I've set up for that.
-
 <br/>
 
 ## 🛠️ Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,git,github,githubactions&theme=dark" /><br/><br/>
+**Languages & tools**
 
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/LLaMA_3-0668E1?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agentic_AI-3C3489?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-1D9E75?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=python,git,github,githubactions&theme=dark" alt="Python, Git, GitHub, GitHub Actions"/>
+
+**AI & ML**
+
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" alt="Groq"/>
+<img src="https://img.shields.io/badge/LLaMA_3-0668E1?style=for-the-badge&logo=meta&logoColor=white" alt="LLaMA 3"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Agentic_AI-3C3489?style=for-the-badge&logoColor=white" alt="Agentic AI"/>
+<img src="https://img.shields.io/badge/RAG-1D9E75?style=for-the-badge&logoColor=white" alt="RAG"/>
+
+**Apps & deployment**
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Robotics-080C14?style=for-the-badge&logoColor=00E5FF" alt="Robotics"/>
 
 </div>
 
 <br/>
 
-## 📊 GitHub stats
+## 📊 GitHub activity
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=ermohangc07&show_icons=true&theme=dark&hide_border=true&bg_color=080C14&title_color=00E5FF&icon_color=00E5FF&text_color=E6F1FB"/>
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ermohangc07&layout=compact&hide_border=true&bg_color=080C14&title_color=00E5FF&text_color=E6F1FB"/>
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ermohangc07&theme=dark&hide_border=true&background=080C14&ring=00E5FF&fire=FF6B35&currStreakLabel=00E5FF"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=ermohangc07&show_icons=true&theme=dark&hide_border=true&bg_color=080C14&title_color=00E5FF&icon_color=00E5FF&text_color=E6F1FB" alt="GitHub stats"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=ermohangc07&layout=compact&theme=dark&hide_border=true&bg_color=080C14&title_color=00E5FF&text_color=E6F1FB" alt="Top languages"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ermohangc07&theme=react-dark&bg_color=080C14&color=00E5FF&line=FF6B35&point=E6F1FB&hide_border=true" width="90%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ermohangc07&theme=react-dark&bg_color=080C14&color=00E5FF&line=FF6B35&point=E6F1FB&hide_border=true" width="90%" alt="Contribution activity graph"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/ermohangc07/ermohangc07/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution snake"/>
 
 </div>
 
 <!--
-  Note: the original github-readme-stats.vercel.app project is archived.
-  The cards above use its actively maintained successor, github-stats-extended,
-  plus streak-stats and activity-graph. If any of these stop rendering because
-  the free demo instance is rate-limited or down, self-host via the "Deploy on
-  Vercel" button in each project's repo — that gives you a stable URL that
-  isn't sharing rate limits with the rest of GitHub.
--->
-
-<br/>
-
-## 🐍 Contribution snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/ermohangc07/ermohangc07/output/github-contribution-grid-snake-dark.svg" width="90%"/>
-</div>
-
-<!--
-  This animated snake is generated by a GitHub Actions workflow, not a static
-  image — it eats your contribution graph once a day. To enable it:
-  1. Add a workflow file (e.g. .github/workflows/snake.yml) using
-     Platane/snk@v3 in your ermohangc07/ermohangc07 profile repo.
-  2. It commits the generated SVG to an `output` branch automatically.
-  3. Point the <img> src above at that branch, as shown.
-  Until the workflow runs once, this image will 404 — that's expected on
-  first setup.
+  The streak card (github-readme-streak-stats.herokuapp.com) was removed because
+  its free shared instance is often down and shows a broken image. If you want
+  it back, self-host it from github.com/DenverCoder1/github-readme-streak-stats.
+  The snake is regenerated daily by .github/workflows/snake.yml.
 -->
 
 <br/>
 
 <div align="center">
 
-### 💬 *Open to opportunities in AI engineering, agentic systems, and applied ML.*
+## 🤝 Let's work together
+
+I'm open to **AI engineering, agentic systems and applied ML** roles, and happy to talk about agents, RAG, or teaching kids to code.
+
+<a href="https://www.linkedin.com/in/ermohangc07"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://www.tiktok.com/@er.mohangc07"><img src="https://img.shields.io/badge/TikTok-080C14?style=for-the-badge&logo=tiktok&logoColor=00E5FF" alt="TikTok"/></a>
 
 </div>
