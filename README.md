@@ -10,10 +10,8 @@
 
 <a href="https://www.linkedin.com/in/ermohangc07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://goal-driven-agent.streamlit.app"><img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live demo"/></a>
-<!-- TODO: add your public email and resume link, then uncomment these two badges.
-<a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-00E5FF?style=for-the-badge&logo=gmail&logoColor=080C14" alt="Email"/></a>
-<a href="YOUR_RESUME_LINK_HERE"><img src="https://img.shields.io/badge/Resume-534AB7?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
--->
+<a href="https://mohangc.com.np"><img src="https://img.shields.io/badge/Website-mohangc.com.np-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=080C14" alt="Website"/></a>
+<a href="mailto:gcmohan405@gmail.com"><img src="https://img.shields.io/badge/Email-534AB7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=ermohangc07&style=for-the-badge&color=534AB7&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
@@ -229,6 +227,8 @@ Screens and ranks resumes against a job description. Next up: ranking many resum
 I'm open to **AI engineering, agentic systems and applied ML** roles, and happy to talk about agents, RAG, or teaching kids to code.
 
 <a href="https://www.linkedin.com/in/ermohangc07"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+<a href="https://mohangc.com.np"><img src="https://img.shields.io/badge/Visit_my_website-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=080C14" alt="Visit my website"/></a>
+<a href="mailto:gcmohan405@gmail.com"><img src="https://img.shields.io/badge/Email_me-534AB7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
 <a href="https://www.tiktok.com/@er.mohangc07"><img src="https://img.shields.io/badge/TikTok-080C14?style=for-the-badge&logo=tiktok&logoColor=00E5FF" alt="TikTok"/></a>
 
 </div>
