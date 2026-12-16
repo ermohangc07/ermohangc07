@@ -203,7 +203,7 @@ Screens and ranks resumes against a job description. Next up: ranking many resum
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ermohangc07&theme=react-dark&bg_color=080C14&color=00E5FF&line=FF6B35&point=E6F1FB&hide_border=true" width="90%" alt="Contribution activity graph"/>
+<img src="https://raw.githubusercontent.com/ermohangc07/ermohangc07/output/activity-graph.svg" width="90%" alt="Contribution activity graph"/>
 
 <br/><br/>
 
@@ -215,7 +215,9 @@ Screens and ranks resumes against a job description. Next up: ranking many resum
   The streak card (github-readme-streak-stats.herokuapp.com) was removed because
   its free shared instance is often down and shows a broken image. If you want
   it back, self-host it from github.com/DenverCoder1/github-readme-streak-stats.
-  The snake is regenerated daily by .github/workflows/snake.yml.
+  The activity graph and the snake are both generated daily by
+  .github/workflows/snake.yml and served from the `output` branch, so they
+  don't depend on any third-party image service.
 -->
 
 <br/>
